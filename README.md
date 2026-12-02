@@ -8,4 +8,4 @@ herefter skal du scanne QR-koden fra terminalen. Sørg for at være på samme in
 
 Link til Demovideo:
 
-https://youtu.be/CvgYItxXxqE
+https://youtube.com/shorts/ZlZZYtA4740
